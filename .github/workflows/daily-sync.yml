@@ -40,9 +40,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p data/state data/articles
-          git fetch origin state/manifest:refs/remotes/origin/state/manifest || true
-          if git show-ref --verify --quiet refs/remotes/origin/state/manifest; then
-            git show origin/state/manifest:data/state/manifest.json > data/state/manifest.json || true
+
+          if git ls-remote --exit-code --heads origin state/manifest >/dev/null; then
+            git fetch origin state/manifest:refs/remotes/origin/state/manifest
+            git show origin/state/manifest:data/state/manifest.json > /tmp/manifest.json
+            mv /tmp/manifest.json data/state/manifest.json
             echo "Restored manifest from origin/state/manifest"
           elif [ -f data/state/manifest.json ]; then
             echo "Using manifest from checked-out branch"
@@ -80,26 +82,35 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          cp data/state/manifest.json /tmp/manifest.json
-          git fetch origin state/manifest:refs/remotes/origin/state/manifest || true
-          if git show-ref --verify --quiet refs/remotes/origin/state/manifest; then
-            git switch -C state/manifest origin/state/manifest
+          # Build a commit containing only the manifest, without switching branches.
+          # A temporary index keeps the working tree and the real index untouched,
+          # which avoids "local changes would be overwritten" errors on the first run.
+          blob=$(git hash-object -w data/state/manifest.json)
+          export GIT_INDEX_FILE="${RUNNER_TEMP:-/tmp}/state-index"
+          rm -f "$GIT_INDEX_FILE"
+          git update-index --add --cacheinfo "100644,$blob,data/state/manifest.json"
+          tree=$(git write-tree)
+          unset GIT_INDEX_FILE
+
+          parent=""
+          if git ls-remote --exit-code --heads origin state/manifest >/dev/null; then
+            git fetch origin state/manifest:refs/remotes/origin/state/manifest
+            parent=$(git rev-parse refs/remotes/origin/state/manifest)
+            parent_tree=$(git rev-parse "$parent^{tree}")
+            if [ "$parent_tree" = "$tree" ]; then
+              echo "No manifest changes to commit"
+              exit 0
+            fi
+          fi
+
+          if [ -n "$parent" ]; then
+            commit=$(git commit-tree "$tree" -p "$parent" -m "chore(state): update article manifest [skip ci]")
           else
-            git switch --orphan state/manifest
-            git rm -rf . >/dev/null 2>&1 || true
+            commit=$(git commit-tree "$tree" -m "chore(state): initial article manifest [skip ci]")
           fi
 
-          mkdir -p data/state
-          cp /tmp/manifest.json data/state/manifest.json
-          git add data/state/manifest.json
-
-          if git diff --cached --quiet; then
-            echo "No manifest changes to commit"
-            exit 0
-          fi
-
-          git commit -m "chore(state): update article manifest [skip ci]"
-          git push origin state/manifest
+          git push origin "$commit:refs/heads/state/manifest"
+          echo "Persisted manifest to origin/state/manifest"
 
       - name: Upload run artifacts
         if: always()
