@@ -1,0 +1,112 @@
+name: Daily OptiBot Knowledge Sync
+
+on:
+  schedule:
+    # 02:00 UTC daily (09:00 Asia/Ho_Chi_Minh)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-optibot-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Restore state manifest (stable source of truth)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p data/state data/articles
+          git fetch origin state/manifest:refs/remotes/origin/state/manifest || true
+          if git show-ref --verify --quiet refs/remotes/origin/state/manifest; then
+            git show origin/state/manifest:data/state/manifest.json > data/state/manifest.json || true
+            echo "Restored manifest from origin/state/manifest"
+          elif [ -f data/state/manifest.json ]; then
+            echo "Using manifest from checked-out branch"
+          else
+            echo "No existing manifest found; first run will create one"
+          fi
+
+      - name: Run scraper + delta upload job
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.0-flash' }}
+          GEMINI_FILE_SEARCH_STORE_NAME: ${{ vars.GEMINI_FILE_SEARCH_STORE_NAME || '' }}
+          ASSISTANT_DISPLAY_NAME: ${{ vars.ASSISTANT_DISPLAY_NAME || 'OptiBot Mini' }}
+          HELP_CENTER_BASE_URL: ${{ vars.HELP_CENTER_BASE_URL || 'https://support.optisigns.com' }}
+          HELP_CENTER_LOCALE: ${{ vars.HELP_CENTER_LOCALE || 'en-us' }}
+          MIN_ARTICLES: ${{ vars.MIN_ARTICLES || '30' }}
+          REQUEST_TIMEOUT_SECONDS: ${{ vars.REQUEST_TIMEOUT_SECONDS || '30' }}
+          MAX_RETRIES: ${{ vars.MAX_RETRIES || '3' }}
+          LOG_LEVEL: INFO
+          ARTICLES_DIR: data/articles
+          STATE_PATH: data/state/manifest.json
+        run: |
+          python main.py
+
+      - name: Persist state manifest to state branch
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -f data/state/manifest.json ]; then
+            echo "No manifest file to persist"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          cp data/state/manifest.json /tmp/manifest.json
+          git fetch origin state/manifest:refs/remotes/origin/state/manifest || true
+          if git show-ref --verify --quiet refs/remotes/origin/state/manifest; then
+            git switch -C state/manifest origin/state/manifest
+          else
+            git switch --orphan state/manifest
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          mkdir -p data/state
+          cp /tmp/manifest.json data/state/manifest.json
+          git add data/state/manifest.json
+
+          if git diff --cached --quiet; then
+            echo "No manifest changes to commit"
+            exit 0
+          fi
+
+          git commit -m "chore(state): update article manifest [skip ci]"
+          git push origin state/manifest
+
+      - name: Upload run artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-artifacts
+          path: |
+            data/state/manifest.json
+            data/articles/*.md
+          if-no-files-found: warn

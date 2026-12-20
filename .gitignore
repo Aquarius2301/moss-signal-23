@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.*
+!.env.sample
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime artifacts (keep state manifest tracked intentionally)
+data/articles/*.md
+!data/articles/.gitkeep
+logs/
+*.log
+
+# Local temp
+/tmp/
+drafts/
