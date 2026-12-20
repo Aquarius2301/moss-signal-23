@@ -55,8 +55,10 @@ docker run --rm -e GEMINI_API_KEY=your_key optibot-kb-sync:local
 
 - Workflow: `.github/workflows/daily-sync.yml` (daily cron + manual dispatch).
 - State persistence: manifest is restored/persisted on the `state/manifest` git branch (stable source of truth, not runner temp filesystem). Workflow uses concurrency to avoid overlapping runs.
-- Logs / last run: GitHub Actions run logs for this workflow (add your repo link here):
-  - `https://github.com/<owner>/<repo>/actions/workflows/daily-sync.yml`
+- Workflow link: `https://github.com/Aquarius2301/moss-signal-23/actions/workflows/daily-sync.yml`
+- Verified run / logs: `https://github.com/Aquarius2301/moss-signal-23/actions/runs/50649291691`
+  - Result: success, all steps passed (scrape, delta upload, state persist, artifact upload).
+  - Artifact: `sync-artifacts` (manifest + generated Markdown files).
 
 Required GitHub secret: `GEMINI_API_KEY`. Optional repo variables: `GEMINI_FILE_SEARCH_STORE_NAME`, `GEMINI_MODEL`, `ASSISTANT_DISPLAY_NAME`.
 
@@ -73,7 +75,7 @@ You are OptiBot, the customer-support bot for OptiSigns.com.
 ```
 
 Sanity check question: `How do I add a YouTube video?`  
-Screenshot (add after running in AI Studio): `docs/screenshots/ai-studio-youtube-answer.png`
+Screenshot: `docs/screenshots/ai-studio-youtube-answer.png`
 
 ## Chunking strategy
 
