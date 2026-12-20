@@ -15,6 +15,8 @@ Small pipeline that scrapes OptiSigns Help Center articles, converts them to cle
    ```
 4. Set `GEMINI_API_KEY` in `.env` (or export it in your shell). Do not commit secrets.
 
+> Windows: if `python` is not on PATH, use `py -3` instead (e.g. `py -3 -m pip install -r requirements.txt`, `py -3 main.py`). On macOS/Linux use `python3`.
+
 ## Run locally
 
 Scrape + convert + delta-detect + upload (real Gemini API):
