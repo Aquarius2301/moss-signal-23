@@ -51,7 +51,8 @@ def html_to_markdown(article: Article, base_url: str) -> str:
     markdown_body = _clean_markdown(markdown_body)
 
     header = _build_header(article)
-    return f"{header}\n\n{markdown_body}\n"
+    footer = _build_footer(article)
+    return f"{header}\n\n{markdown_body}\n\n{footer}\n"
 
 
 def _build_header(article: Article) -> str:
@@ -64,6 +65,17 @@ def _build_header(article: Article) -> str:
         f"Updated At: {article.updated_at}",
     ]
     return "\n".join(lines)
+
+
+def _build_footer(article: Article) -> str:
+    # Repeat citation line at the end so retrieved chunks near the bottom still carry the URL.
+    return "\n".join(
+        [
+            "---",
+            f"Source: {article.title}",
+            f"Article URL: {article.html_url}",
+        ]
+    )
 
 
 def _clean_markdown(text: str) -> str:
