@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseline_timestamp": "2026-12-21T07:20:30+00:00",
-  "last_run_at": "2026-12-24T08:22:44+00:00",
+  "last_run_at": "2026-12-25T08:39:40+00:00",
   "store_name": "fileSearchStores/optibot-mini-55f4n8hipbuw",
   "articles": {
     "20062273670163": {
@@ -13,7 +13,7 @@
       "content_hash": "5ac3578a65603f1e333b5ca9fd55f3f0424f863b7e71babba003409089c1ebde",
       "local_path": "data/articles/how-to-control-and-schedule-playlist-items.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtocontrolandscheduleplay-3006icvkn5kb",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:20:35+00:00"
     },
     "20153471319187": {
@@ -25,7 +25,7 @@
       "content_hash": "e4815e9e270a25a3e32c352ea8afed1313d19bd7f2ce2700a0988fd6a3377f15",
       "local_path": "data/articles/external-storage-on-optisigns-devices.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/externalstorageonoptisignsd-xoy30ekduzcx",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:20:40+00:00"
     },
     "20425113117459": {
@@ -37,7 +37,7 @@
       "content_hash": "cbbe89c2eacbf57536424ebcd3321f1fe20d6ca0115cce706fded452843f0da2",
       "local_path": "data/articles/navigating-through-optisigns-template-library.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/navigatingthroughoptisignst-2n0m82qthm3t",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:20:44+00:00"
     },
     "20428606424723": {
@@ -49,7 +49,7 @@
       "content_hash": "b7aefe710455c4a26c2c4fafcfbb21ec48c625e2fa4ebfae1f702b4b8bd39de1",
       "local_path": "data/articles/how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-designer.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousecoordinatebasedposi-mcxvfh8y6h3a",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:20:48+00:00"
     },
     "20750060900883": {
@@ -61,7 +61,7 @@
       "content_hash": "a5af6e504d72dc63b99994418dd832bfa0f5fd5070d028fee0f997dffcfa4cec",
       "local_path": "data/articles/your-facebook-page-doesnt-show-in-the-dropdown-list.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/yourfacebookpagedoesntshowi-i0ozd7defj6k",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:20:53+00:00"
     },
     "20879903340947": {
@@ -73,7 +73,7 @@
       "content_hash": "996ceb44f228d01afa7ecfaaa44b2f0e6c68e5fcc012977007da6602efc29bf0",
       "local_path": "data/articles/how-to-use-content-tags-in-the-playlist.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousecontenttagsinthepla-fl9xlol1vzoi",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:20:57+00:00"
     },
     "21708242980755": {
@@ -85,7 +85,7 @@
       "content_hash": "4ce447745f46a0e81c2738996cd29d7d84d99bbe621286ea642157cb2f314387",
       "local_path": "data/articles/sharing-playlists-and-folders-with-external-users.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/sharingplaylistsandfoldersw-rgd9t31xi6tt",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:02+00:00"
     },
     "22474034993043": {
@@ -97,7 +97,7 @@
       "content_hash": "ed1f84ca338771cc9500d2137cd162c96c76fb3476a4a0f224a63e9e04f73edc",
       "local_path": "data/articles/advanced-playlist-item-playback-control-campaign-management.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/advancedplaylistitemplaybac-mmy554lftwm7",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:06+00:00"
     },
     "22875592994195": {
@@ -109,7 +109,7 @@
       "content_hash": "b68ec7247f7071da9e3d657207e89c457bed1d47ba7f3f18ac1d2403d3aa6e59",
       "local_path": "data/articles/how-to-integrate-api-and-publish-api-data-via-optisync.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtointegrateapiandpublish-v6xsa8q5ey73",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:10+00:00"
     },
     "23030445716883": {
@@ -121,7 +121,7 @@
       "content_hash": "b16b205a616308394041831a7331716b08eaa25435c6c8079c6fb81b82406548",
       "local_path": "data/articles/how-to-setup-aericast-meet-wireless-video-conferencing.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtosetupaericastmeetwirel-d8qznld2fz6c",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:14+00:00"
     },
     "23274673797139": {
@@ -133,7 +133,7 @@
       "content_hash": "7d566fa84a600542b67be39bd3be288cec68243adad4c4e42a7bcdbb9674a5d3",
       "local_path": "data/articles/how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2-2023-model.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoenableautostartonfireo-qysf98fhvwco",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:18+00:00"
     },
     "23565267463315": {
@@ -145,7 +145,7 @@
       "content_hash": "43e359e306c8396a3fd03ecab6771a6ec453f91238aa6e77cdbf0464ae75aabb",
       "local_path": "data/articles/engage-plan-faqs.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/engageplanfaqsmd-j6jop9x7rl8k",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:23+00:00"
     },
     "23566927217939": {
@@ -157,7 +157,7 @@
       "content_hash": "0623e8bb26f32a87e0717b827d62b15255ac2aef111bbc9c7ec9d60f9ea17485",
       "local_path": "data/articles/how-to-use-check-in-app-with-sms-follow-up.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousecheckinappwithsmsfo-kmiaew2xda9o",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:27+00:00"
     },
     "23629657318547": {
@@ -169,7 +169,7 @@
       "content_hash": "f6848b33d0f46c83b5f81e4633eff53fee575850c2ed80bd3704de7213dfef54",
       "local_path": "data/articles/how-to-get-google-review-link.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtogetgooglereviewlinkmd-osj9qfdcmhch",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:31+00:00"
     },
     "24338756617747": {
@@ -181,7 +181,7 @@
       "content_hash": "24eef06274df2c7a0c6286ac1114216a961cde649d6405a6ec2597487188af07",
       "local_path": "data/articles/feeds-and-how-to-use-them.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/feedsandhowtousethemmd-dbm5igwfu6ga",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:35+00:00"
     },
     "25127398699667": {
@@ -193,7 +193,7 @@
       "content_hash": "2293f8194ebcd54a525ca79e7857e68169ffec21e532a62d24dc3575cb24da9e",
       "local_path": "data/articles/how-to-add-a-qr-code-in-designs-using-optisigns-designer.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoaddaqrcodeindesignsusi-c28l97hzeha5",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:40+00:00"
     },
     "25273043501587": {
@@ -205,7 +205,7 @@
       "content_hash": "ac790454a36ff0400e0065f3e2d7f19a49d266ffeba8c6a2cf7ada8ad9aa30cd",
       "local_path": "data/articles/how-to-lockdown-ipadsingle-app-with-guided-accessibility.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtolockdownipadsingleappw-fpqwe98a5q1t",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:44+00:00"
     },
     "27267311796243": {
@@ -217,7 +217,7 @@
       "content_hash": "0fc3bad963550a9797df326334c17f683e5af47eea1de6836ad99fc8fed86487",
       "local_path": "data/articles/optistick.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/optistickmd-xtxpbfkd40hi",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:48+00:00"
     },
     "27356288211859": {
@@ -229,7 +229,7 @@
       "content_hash": "1af590e0022219fbe40285109551c7b9c48eae763642c4fb61958379107eb953",
       "local_path": "data/articles/how-to-use-icloud-calendar-with-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtouseicloudcalendarwitho-xyt73wglkpo9",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:52+00:00"
     },
     "27458261258387": {
@@ -241,7 +241,7 @@
       "content_hash": "c2c97c1da95c8cbbe171b9cd813b65fb09e135631ea033e98f56bdd571e3f81a",
       "local_path": "data/articles/move-screens-or-devices-from-one-account-to-another.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/movescreensordevicesfromone-z1pw6aqocijh",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:21:56+00:00"
     },
     "27463953562899": {
@@ -253,7 +253,7 @@
       "content_hash": "6508a50bfdeeee326248fbbf7571aae8720634846e4069ce737fa8ca9f3a45be",
       "local_path": "data/articles/amazon-tv-firestick-troubleshooting-guide.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/amazontvfiresticktroublesho-mqj86habcdbm",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:00+00:00"
     },
     "27690296225555": {
@@ -265,7 +265,7 @@
       "content_hash": "1bfe57157b6cfba34585d15813684507c67112f0599541a5e3a004faae204d23",
       "local_path": "data/articles/ai-camera-app-quick-start.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/aicameraappquickstartmd-7hf032myktkt",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:05+00:00"
     },
     "28115946505107": {
@@ -277,7 +277,7 @@
       "content_hash": "ea9bc1302f406685109e566ec8e57679d77f892c964644cf4811bd6b4e5b250f",
       "local_path": "data/articles/how-to-change-engagekiosk-style-preferences.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtochangeengagekioskstyle-hypdt01s6tdp",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:10+00:00"
     },
     "28140190892307": {
@@ -289,7 +289,7 @@
       "content_hash": "4481fbb66fcf981842dedc6d35d1e2aa4e7e7d7fa7cb8c3d004b2d082d50ea72",
       "local_path": "data/articles/how-to-use-qr-overlay-app-in-engage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtouseqroverlayappinengag-mgv0jgjib820",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:14+00:00"
     },
     "28295104605843": {
@@ -301,7 +301,7 @@
       "content_hash": "3161240677ea11a7b35e1a70f66db60e3ccc1e7c4a01f8d735576c9308df21d7",
       "local_path": "data/articles/how-to-create-use-playlists.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtocreateuseplaylistsmd-xvhiy9n01l6h",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:18+00:00"
     },
     "28421615261971": {
@@ -313,7 +313,7 @@
       "content_hash": "fa1de00a6b0467feeefeec2d4d4cae883305c36eb8dbd98843a86384897d9550",
       "local_path": "data/articles/roku-troubleshooting-guide.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/rokutroubleshootingguidemd-p7v6fulm5lyx",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:22+00:00"
     },
     "28424138317971": {
@@ -325,7 +325,7 @@
       "content_hash": "f92b1a511124ef43848c13ffc55d4cbb75f847a80775f25d9b5308158fc83b32",
       "local_path": "data/articles/samsung-tizen-tvs-troubleshooting-guide.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/samsungtizentvstroubleshoot-k98tcxbyvjsx",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:26+00:00"
     },
     "28427819992979": {
@@ -337,7 +337,7 @@
       "content_hash": "9f7c55f0f169957b09e9050347b21de6c884ecb32e3a233356388fca77bee8d0",
       "local_path": "data/articles/performancestability-issues-on-android-devices-and-best-practices.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/performancestabilityissueso-6me89n95qtat",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:31+00:00"
     },
     "28598173096723": {
@@ -349,7 +349,7 @@
       "content_hash": "d9d48d285a428c5146b62674e303968af771fb113a3f421fa9d2eb6ca8f2e95f",
       "local_path": "data/articles/how-to-create-and-use-operational-schedules-hdmi-cec-rs-232.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtocreateanduseoperationa-1sw1l799rj20",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:35+00:00"
     },
     "29217646663187": {
@@ -361,7 +361,7 @@
       "content_hash": "7a4a6f36f0dfbd1bb2a7160bc8f55d7a79981ba9d7ae046b0b40ab9b632dd036",
       "local_path": "data/articles/how-to-set-up-dynamic-data-mapping-with-optisync.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtosetupdynamicdatamappin-a3q1ngghdf62",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:39+00:00"
     },
     "29232460955539": {
@@ -373,7 +373,7 @@
       "content_hash": "68523856a8355a9e93c5c6b0da99740c422266049c45aaa178352bfd35b3db2d",
       "local_path": "data/articles/how-to-create-an-attract-screen-for-your-kiosk.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtocreateanattractscreenf-a2gjmkdbwwxp",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:44+00:00"
     },
     "29238381023123": {
@@ -385,7 +385,7 @@
       "content_hash": "81511aef18daaa7f748ce221d0032994745bc80f5248ad66e6a66c77885a1755",
       "local_path": "data/articles/how-to-clear-cache-on-a-brightsign-player.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoclearcacheonabrightsig-vmdbkspwal9n",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:48+00:00"
     },
     "29465595849235": {
@@ -397,7 +397,7 @@
       "content_hash": "7cf8cf0e77e29edeefc7d1a9f32d6fe2abe87c6777972dea29f4e9db4ecd6c75",
       "local_path": "data/articles/list-of-supported-cities-for-weather-wall-city-themes.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/listofsupportedcitiesforwea-wiimuthlte0q",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:52+00:00"
     },
     "29792081890323": {
@@ -409,7 +409,7 @@
       "content_hash": "0bba7922fa352c0efe5d3cfe992c0deef994df8c1bfddb9811aa918d956a83a6",
       "local_path": "data/articles/guide-for-creating-content-with-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/guideforcreatingcontentwith-n5lkhhrkn83w",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:22:57+00:00"
     },
     "30304278652563": {
@@ -421,7 +421,7 @@
       "content_hash": "018f3997d95b93d3b28bc899c411b34cb7f1d97add4e5b7cdce80a70ecba9243",
       "local_path": "data/articles/how-to-use-the-mobile-app-for-remote-control.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousethemobileappforremo-ah5rqim8c9hj",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:01+00:00"
     },
     "30310366838803": {
@@ -433,7 +433,7 @@
       "content_hash": "b6eb8ac7c018396f70d6fb07558a858586c24f0d7b4c9e2c4ee5be19c39b3291",
       "local_path": "data/articles/enabling-lock-down-mode-on-touch-screen-devices.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/enablinglockdownmodeontouch-2h7i7xo1nc82",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:05+00:00"
     },
     "31113088917907": {
@@ -445,7 +445,7 @@
       "content_hash": "e7c8e5485671587a8fe9038d97aa59d342bea892d00e07e3c5660adc1329800c",
       "local_path": "data/articles/how-to-use-toast-api-data-with-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousetoastapidatawithopt-lwa4pwtg169r",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:09+00:00"
     },
     "31449657955347": {
@@ -457,7 +457,7 @@
       "content_hash": "ab99d35e6c50efbbb23b8e658de5bc880fc393bbc222b2bcdaaf7f1d00061fc0",
       "local_path": "data/articles/getting-started-with-touch-screen-kiosks.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/gettingstartedwithtouchscre-bp7n0srgqaq1",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:14+00:00"
     },
     "31695220475283": {
@@ -469,7 +469,7 @@
       "content_hash": "7ed01358d00bbfd8f6464dacf9a8fea5b06eaaec5b5ccb4930b80a248425ad70",
       "local_path": "data/articles/configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/configuringmassdeploymentwi-c5yb9gbgwz9u",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:18+00:00"
     },
     "31860170199955": {
@@ -481,7 +481,7 @@
       "content_hash": "0bce985c4cfea7934512bb8cbbca70f7fce44244be835c3c5adfdf68aadd48ce",
       "local_path": "data/articles/integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/integratingpointofsalepossy-zj38mxoe5o3e",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:23+00:00"
     },
     "31960461758611": {
@@ -493,7 +493,7 @@
       "content_hash": "35969a9832cde456abdd44df9599ba0e7d7d9e29f05037cff56c0b166e0d7f9c",
       "local_path": "data/articles/how-to-order-a-preconfigured-optisigns-android-stick.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoorderapreconfiguredopt-dcpxust4wxot",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:27+00:00"
     },
     "32860569148819": {
@@ -505,7 +505,7 @@
       "content_hash": "4142b70f9700043555356924cde8f1981197bc6645a018ca747bbc293c9e4798",
       "local_path": "data/articles/how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtosetupapowerbiservicepr-sovodz985gr3",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:31+00:00"
     },
     "33382537925267": {
@@ -517,7 +517,7 @@
       "content_hash": "b4742c8a847a00a7fe67f333777e26cb5279d3145c4041a7c166d86e2366c1b5",
       "local_path": "data/articles/making-a-video-wall-with-optisigns-video-wall-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/makingavideowallwithoptisig-kropn9xvji6w",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:35+00:00"
     },
     "33940834613139": {
@@ -529,7 +529,7 @@
       "content_hash": "2b5748e41467532466713d386f5fdc28e0340c0327e4d7c2ee01bb1bdaaf3f25",
       "local_path": "data/articles/what-do-i-get-with-an-optisigns-free-plan.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/whatdoigetwithanoptisignsfr-dhwm49277nae",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:43+00:00"
     },
     "34379983350163": {
@@ -541,7 +541,7 @@
       "content_hash": "f2269a5be61c4fd6ad931f54243b595669fdcc4fe54906428e8365af8268c30b",
       "local_path": "data/articles/accepted-payment-methods-and-currencies.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/acceptedpaymentmethodsandcu-wb1qdlwtbro7",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:50+00:00"
     },
     "35184720136595": {
@@ -553,7 +553,7 @@
       "content_hash": "9ab18d6d740cf247e870b018d8079ce6bc84d7e18c9cedc314a7b296e804618f",
       "local_path": "data/articles/how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoinstallarootcertificat-nr74tns009t9",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:54+00:00"
     },
     "36501302096915": {
@@ -565,7 +565,7 @@
       "content_hash": "507dbad8d694d3a57a4392504d1eaba84f5690d185471690fe4d0c8d4a27ed4b",
       "local_path": "data/articles/how-to-access-the-troubleshooting-page-of-the-optisigns-player.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoaccessthetroubleshooti-uxcb87p01avn",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:23:58+00:00"
     },
     "36911639377683": {
@@ -577,7 +577,7 @@
       "content_hash": "ccfcf89cf213211a1ddea6228c910feb11b2b507b613563c19628bb08f1399ca",
       "local_path": "data/articles/how-to-use-optisigns-with-microsoft-teams-rooms.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtouseoptisignswithmicros-c4f7uukwc3sn",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:02+00:00"
     },
     "37966066335891": {
@@ -589,7 +589,7 @@
       "content_hash": "fd0a0f2d6262ded2f70ce879eef419e916d2b25e41474050309d83ca75f50eae",
       "local_path": "data/articles/getting-started-with-an-optisigns-free-trial.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/gettingstartedwithanoptisig-935c5q34tdvu",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:06+00:00"
     },
     "38062664690195": {
@@ -601,7 +601,7 @@
       "content_hash": "f47768830612bd23f2c601df7bfdad40c6fd0362f2106a7b7f21cfad3a72edab",
       "local_path": "data/articles/tagging-in-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/tagginginoptisignsmd-gf1bl03as196",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:10+00:00"
     },
     "39080869746067": {
@@ -613,7 +613,7 @@
       "content_hash": "f077e40f9be7840ce3793ead0c0137f0867f3acd0e4a727a8252b34b39291fdb",
       "local_path": "data/articles/handle-oauth-authentication-using-api-gateway-pre-request-configuration.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/handleoauthauthenticationus-n0aqv1s0tqyx",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:15+00:00"
     },
     "39250660729747": {
@@ -625,7 +625,7 @@
       "content_hash": "9fe8d8e3b12cfb0ccd91199cd703eec9d3101b3bd75af16fe3531d350a126650",
       "local_path": "data/articles/how-to-use-the-tableau-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousethetableauappmd-6mv4nyh18aq4",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:19+00:00"
     },
     "39488874989587": {
@@ -637,7 +637,7 @@
       "content_hash": "325c175256c13c0bb8c93e2642fdcdb7925bf69962eee58b6e9e6a6f4463bd96",
       "local_path": "data/articles/fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/fixingunexpectedscreenrotat-cv6tgoro4t8g",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:23+00:00"
     },
     "40147900639891": {
@@ -649,7 +649,7 @@
       "content_hash": "b209abdff9f3f410784b664e9c8a69c5633be6e3bf86382eacb5e93dea1020bf",
       "local_path": "data/articles/optistick-troubleshooting-guide.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/optisticktroubleshootinggui-8srdgsumlbqu",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:27+00:00"
     },
     "40212027797523": {
@@ -661,7 +661,7 @@
       "content_hash": "d8852c315cd473be4ee0b9dfb47384d01a11c3a4e02eea92f6e287e7b90cff55",
       "local_path": "data/articles/disk-encryption.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/diskencryptionmd-hmnsomh1p7q7",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:31+00:00"
     },
     "40671590645651": {
@@ -673,7 +673,7 @@
       "content_hash": "c71125b647d5b3f6db6c2880429bc880795076e4ebe0e267880b3ceb692c3984",
       "local_path": "data/articles/how-to-play-licensed-background-music-on-digital-signs-with-optisound.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtoplaylicensedbackground-0g6absgzjbdw",
-      "last_seen_at": "2026-12-24T08:22:43+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:35+00:00"
     },
     "40736654972563": {
@@ -685,7 +685,7 @@
       "content_hash": "a2c468e3c6965e98956effe2b088ecddb6ac5861a6b8255fdd43a156a4922c72",
       "local_path": "data/articles/optisigns-propromax-player-troubleshooting-guide.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/optisignspropromaxplayertro-ehfy2nwnl6h1",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:40+00:00"
     },
     "41432385864595": {
@@ -697,7 +697,7 @@
       "content_hash": "ff4db5b0f0b7de6e547def7d22a6a7e6344312a58058443c100ca741baecefb7",
       "local_path": "data/articles/designer-20-new-features.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/designer20newfeaturesmd-mbcuv9nitg6c",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:44+00:00"
     },
     "42087942047379": {
@@ -709,7 +709,7 @@
       "content_hash": "c4a7a8e3f6c3e32ab7d700865d70a84fb0cbc650314e6183e30e09a2c882fdbd",
       "local_path": "data/articles/getting-started-with-designer.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/gettingstartedwithdesignerm-cv2h59vhk1y7",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:48+00:00"
     },
     "43657735780627": {
@@ -721,7 +721,7 @@
       "content_hash": "93690ea1f2ad4d0c4c2e48838fb544706ac183111189f37e61391aab46466bcd",
       "local_path": "data/articles/user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/usermanagementexamplechainr-gqe41aq8h7eh",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:53+00:00"
     },
     "44890229616403": {
@@ -733,7 +733,7 @@
       "content_hash": "e6b44176bfdd2f699d400062a1fc67498d020a159dc8a4d99ffc1fa48c68a9fe",
       "local_path": "data/articles/using-an-enterprise-network-8021x-with-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/usinganenterprisenetwork802-xhn7to6gtvcp",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:24:57+00:00"
     },
     "45619214182803": {
@@ -745,7 +745,7 @@
       "content_hash": "0f03a759d0bf901306727c6c93f032c9e22d0a872c9b6b783f522f107e78127f",
       "local_path": "data/articles/how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtosetupanoutlookcalendar-1q4mp7qe4scv",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:01+00:00"
     },
     "48241081473043": {
@@ -757,7 +757,7 @@
       "content_hash": "5009f4e17242029dcecd7592757f1ca197aa26f0cf9d1b3c53b7964d0ced7613",
       "local_path": "data/articles/operational-schedule-troubleshooting.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/operationalscheduletroubles-1x0wcth43ocg",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:05+00:00"
     },
     "48626115821459": {
@@ -769,7 +769,7 @@
       "content_hash": "2ff9dbbca227ae3324809fce318fb9186d98d9ab87ab28970aee8b739416ce29",
       "local_path": "data/articles/how-to-use-the-youtube-dashboard-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousetheyoutubedashboard-eurve8f7dnij",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:09+00:00"
     },
     "48656950622227": {
@@ -781,7 +781,7 @@
       "content_hash": "7cdb2e647eac5cf1a9dec65266bd7a0de4af64fc9f211e174e2d8678e1fa2d45",
       "local_path": "data/articles/how-to-use-the-google-search-console-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousethegooglesearchcons-n0d6eoo0eesb",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:13+00:00"
     },
     "48751096814995": {
@@ -793,7 +793,7 @@
       "content_hash": "383be214ebd51698064b41ef6800a95decfee8899eee973a4defcb0548596da2",
       "local_path": "data/articles/how-to-use-the-google-ads-dashboard-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousethegoogleadsdashboa-22ew7ur2taod",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:17+00:00"
     },
     "49039295567891": {
@@ -805,7 +805,7 @@
       "content_hash": "e249f29f2fc1afd3a6be40fe9b3447a52b393b0c55fe2ccec3f30d8965d4fd2d",
       "local_path": "data/articles/chromeos-pwa-instructions.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/chromeospwainstructionsmd-9pjivimybutc",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:21+00:00"
     },
     "51343184586643": {
@@ -817,7 +817,7 @@
       "content_hash": "23b1308449bc30d90602191df895b6e1ee9f67733cea71d1b9291ae009f688b0",
       "local_path": "data/articles/connect-cisco-webex-rooms-to-optisigns-digital-signage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/connectciscowebexroomstoopt-jpx4v8j1wzrl",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:26+00:00"
     },
     "52069065128723": {
@@ -829,7 +829,7 @@
       "content_hash": "bc5b3d4d0f1070d9e0f0b6e175f79d8637bca64e5a0bd9a64ff3a2e3305ca3b6",
       "local_path": "data/articles/connect-zoom-rooms-to-optisigns-digital-signage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/connectzoomroomstooptisigns-qsg5zc6r99yd",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:30+00:00"
     },
     "52113036672403": {
@@ -841,7 +841,7 @@
       "content_hash": "d61d31e0dbe4ca5d41ca298af22782f1e6a67f1f78455f08c718e5c88d6c79f4",
       "local_path": "data/articles/room-integrations-turn-your-meeting-rooms-into-digital-signage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/roomintegrationsturnyourmee-pj9k642ab3hc",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:34+00:00"
     },
     "52350277262483": {
@@ -853,7 +853,7 @@
       "content_hash": "f0df12acfc92fde2738d14d25910e4e7d9680f3e2c8d6f3100faa0502195b49d",
       "local_path": "data/articles/connect-microsoft-teams-rooms-to-optisigns-digital-signage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/connectmicrosoftteamsroomst-7h42cnbvpdkk",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:38+00:00"
     },
     "52412502456083": {
@@ -865,7 +865,7 @@
       "content_hash": "7d743b93e6056d4e2acbb518e4ba00de1113c875fc911de6c47df0bc80601d3f",
       "local_path": "data/articles/connect-google-meet-hardware-to-optisigns-digital-signage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/connectgooglemeethardwareto-nj2cipe0ltrz",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:43+00:00"
     },
     "52523606879251": {
@@ -877,7 +877,7 @@
       "content_hash": "b69eecf1ad396ac29494db32d66f111a264940967f72d5d0a141c0e9b877bd80",
       "local_path": "data/articles/optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/optisignsdigitalsignageappf-gk9xrydgthrm",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:47+00:00"
     },
     "53028011485715": {
@@ -889,7 +889,7 @@
       "content_hash": "79756f0ba8018319f8eb840228820d775b4eb2de22a8510b3bfb16e90f25974c",
       "local_path": "data/articles/how-to-display-a-snowflake-dashboard-with-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtodisplayasnowflakedashb-f5waqlgvuxke",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:51+00:00"
     },
     "53095698149011": {
@@ -901,7 +901,7 @@
       "content_hash": "f512d108e3a65821c3e0393206bd451cded657e1ae531d9e2f88697164235e9b",
       "local_path": "data/articles/using-the-japan-earthquake-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/usingthejapanearthquakeappm-oe2q5068hj1a",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:55+00:00"
     },
     "53216900345875": {
@@ -913,7 +913,7 @@
       "content_hash": "e16815dd5a6f895a5be7faee309e5fb2de368b1b6e90c95e9b2d4a8d63cec776",
       "local_path": "data/articles/what-access-does-optisigns-have-to-my-account-and-devices.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/whataccessdoesoptisignshave-r77we8a8dva6",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:25:59+00:00"
     },
     "53293393593491": {
@@ -925,7 +925,7 @@
       "content_hash": "63f1651afc1216c2d3a2a45dde4afcdfc072d91279a86521720e17a072fd7329",
       "local_path": "data/articles/refer-earn-optisigns-referral-program.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/referearnoptisignsreferralp-eodwtza79ex6",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:26:04+00:00"
     },
     "53497007807251": {
@@ -937,7 +937,7 @@
       "content_hash": "c76e9d542b7265d30c6291a931b61104bd1f2011b4e8fd8db357ba868623b3df",
       "local_path": "data/articles/device-management-and-mass-provisioning.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/devicemanagementandmassprov-1d8b684obc3a",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:26:08+00:00"
     },
     "53952018650515": {
@@ -949,7 +949,7 @@
       "content_hash": "5d8e4ca8022d99b9e5564e454a35d38460f64df1a0ef5e629e370ed1863445b4",
       "local_path": "data/articles/how-to-display-databricks-dashboards-on-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtodisplaydatabricksdashb-a3rkfnz59v5r",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:26:12+00:00"
     },
     "54095075680275": {
@@ -961,7 +961,7 @@
       "content_hash": "b2efa42dd6ac936c15ea88b8282bbf5c68592efbb27aa22e2c8cc22ed18a2c60",
       "local_path": "data/articles/optidev-add-on-free-trial-and-pricing.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/optidevaddonfreetrialandpri-33x6mvs5kp6r",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:26:16+00:00"
     },
     "55416185869331": {
@@ -973,7 +973,7 @@
       "content_hash": "74adc5e011556e9f1cffc4c34ef5c91c26249eea61d08894c05c5957f0302569",
       "local_path": "data/articles/broadcast-send-scheduled-snapshots-of-your-dashboards.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/broadcastsendscheduledsnaps-dmy4x03ibrvh",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:26:20+00:00"
     },
     "55416186918163": {
@@ -985,7 +985,7 @@
       "content_hash": "770eae0e52c281d3c83fa442f8bc41cd05262d3c5d8623f310e10d9f571610ea",
       "local_path": "data/articles/how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtogetamicrosoftteamswebh-oe8rjug631r9",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:39+00:00",
       "last_uploaded_at": "2026-12-21T07:26:24+00:00"
     },
     "55447693635731": {
@@ -997,7 +997,7 @@
       "content_hash": "26c2396933e7031ac6848cce521a07c96fbe422701dd7daffe11765c61bccb2a",
       "local_path": "data/articles/how-to-display-grafana-dashboards-on-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtodisplaygrafanadashboar-sx5l4gc8fiwm",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:28+00:00"
     },
     "55450681344915": {
@@ -1009,7 +1009,7 @@
       "content_hash": "4ee3eddcc660c42aaaef802719c39b974f90988d1ea0e0929e768a135d739476",
       "local_path": "data/articles/connect-sharepoint-news-to-optisigns-digital-signage.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/connectsharepointnewstoopti-5mxbnlwq3368",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:33+00:00"
     },
     "55640830295187": {
@@ -1021,7 +1021,7 @@
       "content_hash": "7db11c3f404992eaba83955bdb61623409127c8e0e4f94f2489052ed8fe37b44",
       "local_path": "data/articles/using-the-japan-transit-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/usingthejapantransitappmd-w13x58l2z6e6",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:37+00:00"
     },
     "55669121864979": {
@@ -1033,7 +1033,7 @@
       "content_hash": "b8ecc9a997beb0feafccc0636a20caf5dc1b3f82a3a2488c3a93b26a4cb19eb8",
       "local_path": "data/articles/using-the-flight-schedule-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/usingtheflightscheduleappmd-6sdjwp8czpql",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:41+00:00"
     },
     "55709616003219": {
@@ -1045,7 +1045,7 @@
       "content_hash": "febb9b8cbfda1f3fd9e442c6cb09a728825cc5224d7ac6fd010f6ff678ecfba3",
       "local_path": "data/articles/using-the-x-social-app-add-on.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/usingthexsocialappaddonmd-w6slognsleyg",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:46+00:00"
     },
     "55719322614803": {
@@ -1057,7 +1057,7 @@
       "content_hash": "3593fd272c171c98988b92f61122176b39f3c957f92ce38bea8b439bf67a2379",
       "local_path": "data/articles/inbound-webhook-datasources-in-designer.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/inboundwebhookdatasourcesin-nhl5omt50eyv",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:50+00:00"
     },
     "55895814798739": {
@@ -1069,7 +1069,7 @@
       "content_hash": "4e05d9a9200e7ca3590400cf8e4a871387a9c72af5f9453a9413de6c537e74ca",
       "local_path": "data/articles/how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtodisplaysalesforcedashb-owyzy4wb1oe1",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:54+00:00"
     },
     "55906396437523": {
@@ -1081,7 +1081,7 @@
       "content_hash": "00d79a51aaed9501ffc44b72def63f29f7cb0703656326c98277a47a0d6d784e",
       "local_path": "data/articles/how-to-use-the-weather-radar-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousetheweatherradarappm-9b50ne6j9dtz",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:26:58+00:00"
     },
     "56493703696659": {
@@ -1093,7 +1093,7 @@
       "content_hash": "5fbe70d1cd94bad39aac00c192c4700b578f8be617acf0fb5f26c0423bbb3cec",
       "local_path": "data/articles/how-to-display-datadog-dashboards-on-optisigns.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtodisplaydatadogdashboar-9blrkvnt0o3p",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:02+00:00"
     },
     "56498363329683": {
@@ -1105,7 +1105,7 @@
       "content_hash": "3df7455ee78cde6170726db8f39675823fb802984860d90fc752a02467fdbdd0",
       "local_path": "data/articles/how-to-use-the-air-quality-index-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousetheairqualityindexa-0yflr48mkt69",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:06+00:00"
     },
     "56498391179667": {
@@ -1117,7 +1117,7 @@
       "content_hash": "f96abe44f80753de1f834d64e1e4efa51952878c01af3e5f5e00278c5d6205e7",
       "local_path": "data/articles/how-to-use-the-eventbrite-events-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousetheeventbriteevents-9ve0029ewirr",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:11+00:00"
     },
     "56987330525587": {
@@ -1129,7 +1129,7 @@
       "content_hash": "155a8f997a51354628f16e9fed6adf160b9a1656758974cc19bf73149cf10377",
       "local_path": "data/articles/connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/connectchatgptclaudeandgrok-i0xka4kvofjk",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:15+00:00"
     },
     "57645638683411": {
@@ -1141,7 +1141,7 @@
       "content_hash": "b9580d5786069f150fe2fa58dc6844193493d2112ac7670255f6ce1ed4d90a7b",
       "local_path": "data/articles/the-new-designer-complete-feature-guide.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/thenewdesignercompletefeatu-p11xfswojoi2",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:19+00:00"
     },
     "57688527779219": {
@@ -1153,7 +1153,7 @@
       "content_hash": "14fffef5229fbb1ac8a312e8ec2d01e953e77d788cb933d13832576c38ddc0f0",
       "local_path": "data/articles/ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/aitoolsinoptisignsoptibotai-68n1a2duys9k",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:23+00:00"
     },
     "57730354923923": {
@@ -1165,7 +1165,7 @@
       "content_hash": "e99762f5d0c3a7578117d419883004f1f1782297dc0ba07a0c72a5fb5a3fdd07",
       "local_path": "data/articles/billing-purchase-orders-invoices-and-tax-exemption.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/billingpurchaseordersinvoic-apblxchrbsp9",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:27+00:00"
     },
     "57946980891027": {
@@ -1177,7 +1177,7 @@
       "content_hash": "db33c5a633d1011115dac0da509785f15878de911cb5bdeefe2bec1c6cef8df3",
       "local_path": "data/articles/optisigns-meeting-viewer-for-zoom.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/optisignsmeetingviewerforzo-m2btjsqjsewi",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:31+00:00"
     },
     "58092679349907": {
@@ -1189,7 +1189,7 @@
       "content_hash": "cd2349480f567e4f6aaccce16dbe457719db0052c127ac99397a5699fabb32f3",
       "local_path": "data/articles/how-to-use-the-25live-app.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousethe25liveappmd-7m72okza2bj1",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:36+00:00"
     },
     "58353855836307": {
@@ -1201,7 +1201,7 @@
       "content_hash": "7bfbb8106d86f3c59532d0570a0a3e759e4c772b3c0c122cdd629aec20c271b3",
       "local_path": "data/articles/how-to-use-trash-to-restore-deleted-content.md",
       "remote_resource_name": "fileSearchStores/optibot-mini-55f4n8hipbuw/documents/howtousetrashtorestoredelet-9op6w46hrcch",
-      "last_seen_at": "2026-12-24T08:22:44+00:00",
+      "last_seen_at": "2026-12-25T08:39:40+00:00",
       "last_uploaded_at": "2026-12-21T07:27:40+00:00"
     }
   }
